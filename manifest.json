@@ -1,7 +1,7 @@
 {
-  "lastProcessedDate": "2026-11-24",
-  "lastInstagramPost": "https://www.instagram.com/p/DgHAz1HJiR8/",
-  "heroSlug": "plant74",
+  "lastProcessedDate": "2026-11-30",
+  "lastInstagramPost": "https://www.instagram.com/p/DgXDPQ1EVxi/",
+  "heroSlug": "plant75",
   "photos": [
     {
       "slug": "plant03",
@@ -270,6 +270,10 @@
     {
       "slug": "plant74",
       "source": "IMG_20261124_105453.jpg"
+    },
+    {
+      "slug": "plant75",
+      "source": "IMG_20261130_180929_281.jpg"
     }
   ],
   "excludedSources": [
